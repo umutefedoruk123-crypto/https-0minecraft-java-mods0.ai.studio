@@ -1,0 +1,8 @@
+{
+  "name": "KüpAtölye",
+  "description": "Minecraft modları, shaderları, kaynak paketleri ve mod paketlerini desteklenen tüm sürümleriyle keşfet ve indir.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
